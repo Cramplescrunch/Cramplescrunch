@@ -1,5 +1,18 @@
 ## Hi there 👋
 
+I'm Arthur, a backend software engineer based in Lille, France. 🌞 
+
+I work mostly with Java and Python but I had the chance to work with amazing engineers who introduced me to Clojure and functional programming and made me realize than simple, boring solutions are usually way better than shiny overengineering.
+
+
+## 🔭 I’m currently working on ...
+
+A lot of personal projects : a small, self-hosted media tracking app ; a personal website ; a learning platform...
+
+## 🌱 I’m currently learning ...
+
+How  to use HTMX with Clojure to develop a minimalist Hypermedia driven app.
+
 <!--
 **Cramplescrunch/Cramplescrunch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
