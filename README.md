@@ -2,7 +2,8 @@
 
 I'm Arthur, a backend software engineer based in Lille, France. 🌞 
 
-I work mostly with Java and Python but I had the chance to work with amazing engineers who introduced me to Clojure and functional programming and made me realize than simple, boring solutions are usually way better than shiny overengineering.
+I work mostly with Java and Python but I had the chance to work with amazing engineers who introduced me to Clojure, functional programming, Emacs and a lot of other cool stuff.
+They made me realize than simple, boring solutions are usually way better than shiny overengineering.
 
 
 ## 🔭 I’m currently working on ...
