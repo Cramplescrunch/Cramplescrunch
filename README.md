@@ -27,7 +27,7 @@ Some personal projects : a small, self-hosted media tracking and journaling app 
 
 ## 🌱 I’m currently learning ...
 
-How  to use HTMX with Clojure to develop a minimalist Hypermedia driven app.
+Programming in Go by solving Advent of Code puzzles and creating a small wishlist web app.
 
 <!--
 **Cramplescrunch/Cramplescrunch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
